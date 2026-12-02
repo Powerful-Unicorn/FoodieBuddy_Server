@@ -94,7 +94,7 @@ flowchart LR
     E --> F[EC2 deployment via SSH]
 ```
 
-The workflow generates application configuration from GitHub Actions secrets, builds the application, publishes an ARM64 Docker image, and updates the container on the remote server via SSH. The current workflow skips tests during the build.
+The workflow generates application configuration from GitHub Actions secrets, builds the application, publishes an ARM64 Docker image, and updates the container on the remote server via SSH.
 
 ## Getting Started
 
@@ -141,9 +141,6 @@ chmod +x gradlew
 
 With default Spring Boot settings, the server runs on `http://localhost:8080`, and Swagger UI is available at `http://localhost:8080/swagger-ui/index.html`.
 
-## Project Status
-
-This repository is an academic prototype, not a production-ready service. Authentication, access control, credential handling, input validation, and automated testing require further hardening before public deployment. Dietary information should not be treated as a guarantee of food safety.
 
 ## Developer
 
